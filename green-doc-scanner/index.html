@@ -1,0 +1,255 @@
+<title>Green Doc Scanner Privacy</title>
+<style>
+:root{
+  --paper:#FAF3E3;
+  --paper-2:#F1E9D6;
+  --ink:#2E3B2A;
+  --ink-dim:#5f6d58;
+  --green:#3C7A4E;
+  --green-soft:#e4efe6;
+  --tape:#E8C15A;
+  --card:#FFFDF6;
+  --red:#C14B3A;
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){
+    --paper:#1b2118;
+    --paper-2:#20271d;
+    --ink:#ece7d8;
+    --ink-dim:#aab49f;
+    --green:#6fb384;
+    --green-soft:#263228;
+    --tape:#b8933f;
+    --card:#232a1f;
+    --red:#e07a65;
+  }
+}
+:root[data-theme="dark"]{
+  --paper:#1b2118;
+  --paper-2:#20271d;
+  --ink:#ece7d8;
+  --ink-dim:#aab49f;
+  --green:#6fb384;
+  --green-soft:#263228;
+  --tape:#b8933f;
+  --card:#232a1f;
+  --red:#e07a65;
+}
+
+*{box-sizing:border-box;}
+body{
+  margin:0;
+  background:var(--paper);
+  color:var(--ink);
+  font-family:'Literata',Georgia,serif;
+  line-height:1.65;
+}
+
+.wrap{max-width:720px;margin:0 auto;padding:0 24px 80px;}
+
+header{
+  padding:64px 0 28px;
+  position:relative;
+}
+.tape{
+  position:absolute;
+  top:18px;
+  left:0;
+  width:78px;
+  height:24px;
+  background:var(--tape);
+  opacity:0.8;
+  border-radius:2px;
+  transform:rotate(-5deg);
+}
+h1{
+  font-family:'Patrick Hand',cursive;
+  font-weight:400;
+  font-size:clamp(34px,6vw,48px);
+  margin:34px 0 6px;
+  text-wrap:balance;
+  letter-spacing:0.01em;
+}
+.underline{
+  width:170px;height:4px;border-radius:4px;
+  background:var(--green);
+  transform:rotate(-1deg);
+  margin-bottom:18px;
+}
+.meta{
+  font-family:'Space Mono',monospace;
+  font-size:12.5px;
+  letter-spacing:0.04em;
+  color:var(--ink-dim);
+  text-transform:uppercase;
+}
+
+.tldr{
+  background:var(--card);
+  border:2px solid var(--ink);
+  border-radius:10px;
+  padding:22px 24px;
+  margin:28px 0 44px;
+  box-shadow:3px 4px 0 rgba(0,0,0,0.12);
+}
+.tldr h2{
+  font-family:'Patrick Hand',cursive;
+  font-weight:400;
+  font-size:22px;
+  margin:0 0 12px;
+}
+.tldr ul{margin:0;padding-left:20px;}
+.tldr li{margin-bottom:8px;}
+.tldr li:last-child{margin-bottom:0;}
+
+section{margin-bottom:38px;}
+h3{
+  font-family:'Patrick Hand',cursive;
+  font-weight:400;
+  font-size:23px;
+  margin:0 0 10px;
+  display:flex;
+  align-items:center;
+  gap:10px;
+}
+h3 .num{
+  font-family:'Space Mono',monospace;
+  font-size:13px;
+  color:var(--green);
+  border:1.5px solid var(--green);
+  border-radius:50%;
+  width:24px;height:24px;
+  display:inline-flex;align-items:center;justify-content:center;
+  flex-shrink:0;
+}
+p{margin:0 0 14px;max-width:62ch;}
+p:last-child{margin-bottom:0;}
+
+.permtable{
+  width:100%;
+  border-collapse:collapse;
+  margin:14px 0 4px;
+  font-size:15px;
+}
+.permtable th, .permtable td{
+  text-align:left;
+  padding:10px 12px;
+  border-bottom:1px solid var(--paper-2);
+  vertical-align:top;
+}
+.permtable th{
+  font-family:'Patrick Hand',cursive;
+  font-weight:400;
+  font-size:16px;
+  color:var(--ink-dim);
+  border-bottom:2px solid var(--ink);
+}
+.permtable td:first-child{white-space:nowrap;font-weight:600;}
+
+.nodata{
+  display:inline-flex;
+  align-items:center;
+  gap:6px;
+  background:var(--green-soft);
+  color:var(--green);
+  border:1.5px solid var(--green);
+  border-radius:20px;
+  padding:3px 12px;
+  font-family:'Space Mono',monospace;
+  font-size:12.5px;
+  margin:2px 6px 2px 0;
+}
+
+footer{
+  margin-top:56px;
+  padding-top:22px;
+  border-top:2px dashed var(--ink);
+  font-size:14px;
+  color:var(--ink-dim);
+}
+footer a{color:var(--green);}
+</style>
+
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Patrick+Hand&family=Literata:ital,opsz,wght@0,7..72,400;0,7..72,500;1,7..72,400&family=Space+Mono:wght@400;700&display=swap">
+
+<div class="wrap">
+  <header>
+    <div class="tape"></div>
+    <p class="meta">Politique de confidentialité</p>
+    <h1>Green Doc Scanner</h1>
+    <div class="underline"></div>
+    <p class="meta">Dernière mise à jour : décembre 2026</p>
+  </header>
+
+  <div class="tldr">
+    <h2>📄 En clair</h2>
+    <ul>
+      <li>L'application fonctionne <strong>entièrement hors ligne</strong>, sur ton téléphone.</li>
+      <li>Aucune création de compte, aucune connexion, aucun identifiant.</li>
+      <li>Tes documents scannés et tes PDF ne quittent jamais ton téléphone, sauf si <em>toi-même</em> tu choisis de les partager.</li>
+      <li>Aucune publicité, aucun traqueur, aucune analyse d'usage, aucune donnée vendue ou transmise à qui que ce soit.</li>
+    </ul>
+  </div>
+
+  <section>
+    <h3><span class="num">1</span>Qui propose cette application</h3>
+    <p>Green Doc Scanner est développée par <strong>5 and more</strong>, un éditeur indépendant d'applications Android gratuites. Cette application permet de scanner des documents papier avec l'appareil photo du téléphone et de les assembler en fichiers PDF.</p>
+  </section>
+
+  <section>
+    <h3><span class="num">2</span>Données que l'application traite</h3>
+    <p>Les seules données traitées par l'application sont celles que tu crées toi-même en l'utilisant :</p>
+    <table class="permtable">
+      <tr><th>Donnée</th><th>Ce qui en est fait</th></tr>
+      <tr><td>Photos de documents</td><td>Prises via l'appareil photo, analysées et recadrées directement sur le téléphone (détection de bords Google ML Kit, exécutée localement). Supprimées automatiquement une fois le PDF créé.</td></tr>
+      <tr><td>Fichiers PDF générés</td><td>Enregistrés uniquement dans le dossier Android que tu choisis toi-même la première fois (via le sélecteur de dossier du système). L'application ne voit et ne touche aucun autre fichier de ton téléphone.</td></tr>
+    </table>
+    <p>Aucune de ces données n'est envoyée vers un serveur : l'application ne dispose d'aucun serveur, et ne se connecte à aucun service en ligne pour fonctionner.</p>
+  </section>
+
+  <section>
+    <h3><span class="num">3</span>Autorisations demandées</h3>
+    <table class="permtable">
+      <tr><th>Autorisation</th><th>Pourquoi</th></tr>
+      <tr><td>Appareil photo</td><td>Pour scanner tes documents. Utilisée uniquement quand tu appuies sur « Scanner ».</td></tr>
+      <tr><td>Accès à un dossier</td><td>Pour enregistrer tes PDF à l'endroit de ton choix, via le sélecteur de dossier natif Android. L'accès est limité à ce seul dossier.</td></tr>
+    </table>
+  </section>
+
+  <section>
+    <h3><span class="num">4</span>Ce que l'application ne fait pas</h3>
+    <p>
+      <span class="nodata">✕ pas de compte</span>
+      <span class="nodata">✕ pas de connexion internet</span>
+      <span class="nodata">✕ pas d'analytics</span>
+      <span class="nodata">✕ pas de publicité</span>
+      <span class="nodata">✕ pas de revente de données</span>
+      <span class="nodata">✕ pas de service tiers</span>
+    </p>
+  </section>
+
+  <section>
+    <h3><span class="num">5</span>Partage de documents</h3>
+    <p>Quand tu utilises le bouton « Partager » ou « Ouvrir », Android te propose de choisir une autre application (messagerie, email, autre lecteur PDF…) pour envoyer ou ouvrir ton fichier. Ce choix t'appartient entièrement : l'application elle-même ne transmet rien à personne de sa propre initiative.</p>
+  </section>
+
+  <section>
+    <h3><span class="num">6</span>Suppression de tes données</h3>
+    <p>Puisque tout reste sur ton téléphone, supprimer tes données est simple : supprime les PDF depuis l'onglet « Mes PDF » de l'application, ou désinstalle l'application — tout fichier qu'elle a créé dans son propre espace disparaît avec elle.</p>
+  </section>
+
+  <section>
+    <h3><span class="num">7</span>Modifications de cette politique</h3>
+    <p>Cette politique décrit l'application telle qu'elle fonctionne aujourd'hui. Si une future version ajoutait un traitement différent (par exemple un suivi du nombre d'utilisateurs, un rapport de plantage envoyé à un service tiers, ou une fonctionnalité utilisant une librairie externe), cette page serait mise à jour <strong>avant</strong> la sortie de cette version pour le décrire clairement — jamais après coup. La date ci-dessus indique la dernière modification.</p>
+  </section>
+
+  <section>
+    <h3><span class="num">8</span>Contact</h3>
+    <p>Pour toute question sur cette politique de confidentialité, écris à <a href="mailto:benjaminmk9+5andmore@gmail.com">benjaminmk9+5andmore@gmail.com</a>.</p>
+  </section>
+
+  <footer>
+    <p>Green Doc Scanner, une application <strong>5 and more</strong> — scan de documents, fonctionnant entièrement hors ligne.</p>
+  </footer>
+</div>
