@@ -2,19 +2,95 @@
 <html lang="fr">
 <head>
 <meta charset="utf-8">
-<title>5 and more — pages légales</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>5 and more</title>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Patrick+Hand&family=Literata:ital,opsz,wght@0,7..72,400;0,7..72,500&display=swap">
 <style>
-body{font-family:system-ui,sans-serif;background:#FAF3E3;color:#2E3B2A;max-width:600px;margin:60px auto;padding:0 20px;line-height:1.6;}
-h1{font-size:28px;}
-ul{padding-left:20px;}
-a{color:#3C7A4E;}
+  :root{
+    --paper:#FAF3E3;
+    --ink:#2E3B2A;
+    --ink-dim:#5f6d58;
+    --green:#3C7A4E;
+    --tape:#E8C15A;
+    --card:#FFFDF6;
+  }
+  @media (prefers-color-scheme: dark){
+    :root:not([data-theme="light"]){
+      --paper:#1b2118;
+      --ink:#ece7d8;
+      --ink-dim:#aab49f;
+      --green:#6fb384;
+      --tape:#b8933f;
+      --card:#232a1f;
+    }
+  }
+  *{box-sizing:border-box;}
+  body{
+    margin:0;
+    background:var(--paper);
+    color:var(--ink);
+    font-family:'Literata',Georgia,serif;
+    line-height:1.65;
+  }
+  .wrap{max-width:640px;margin:0 auto;padding:0 24px 80px;}
+  header{padding:64px 0 20px;position:relative;}
+  .tape{
+    position:absolute;top:14px;left:0;width:78px;height:24px;
+    background:var(--tape);opacity:0.8;border-radius:2px;transform:rotate(-5deg);
+  }
+  h1{
+    font-family:'Patrick Hand',cursive;font-weight:400;
+    font-size:clamp(36px,7vw,52px);margin:34px 0 6px;text-wrap:balance;
+  }
+  .tag{
+    font-family:'Patrick Hand',cursive;font-size:20px;color:var(--green);
+    margin:0 0 18px;transform:rotate(-0.5deg);
+  }
+  .underline{width:150px;height:4px;border-radius:4px;background:var(--green);transform:rotate(-1deg);margin-bottom:28px;}
+  p{max-width:58ch;margin:0 0 16px;}
+  .apps{display:flex;flex-direction:column;gap:14px;margin:36px 0;}
+  .app-card{
+    display:flex;align-items:center;gap:16px;
+    background:var(--card);border:2px solid var(--ink);border-radius:12px;
+    padding:18px 20px;text-decoration:none;color:var(--ink);
+    box-shadow:3px 4px 0 rgba(0,0,0,0.1);
+  }
+  .app-emoji{font-size:32px;}
+  .app-name{font-family:'Patrick Hand',cursive;font-size:21px;}
+  .app-desc{font-size:14px;color:var(--ink-dim);margin-top:2px;}
+  footer{
+    margin-top:50px;padding-top:20px;border-top:2px dashed var(--ink);
+    font-size:13.5px;color:var(--ink-dim);
+  }
+  footer a{color:var(--green);}
 </style>
 </head>
 <body>
-<h1>5 and more</h1>
-<p>Pages légales (politique de confidentialité) des applications publiées par 5 and more.</p>
-<ul>
-<li><a href="./green-doc-scanner/">Green Doc Scanner</a></li>
-</ul>
+<div class="wrap">
+  <header>
+    <div class="tape"></div>
+    <h1>5 and more</h1>
+    <p class="tag">Des petites applis Android, simples et privées.</p>
+    <div class="underline"></div>
+  </header>
+
+  <p>5 and more conçoit des applications Android légères qui font une chose bien, sans compte à créer et sans donnée envoyée vers un serveur.</p>
+
+  <div class="apps">
+    <a class="app-card" href="https://play.google.com/store/apps/details?id=com.greendocscanner.app">
+      <span class="app-emoji">📄</span>
+      <span>
+        <span class="app-name">Green Doc Scanner</span>
+        <div class="app-desc">Scanne tes documents en PDF, 100% hors ligne.</div>
+      </span>
+    </a>
+  </div>
+
+  <footer>
+    <p>Politique de confidentialité : <a href="./green-doc-scanner/">Green Doc Scanner</a></p>
+    <p>Contact : <a href="mailto:5andmore.apps@gmail.com">5andmore.apps@gmail.com</a></p>
+  </footer>
+</div>
 </body>
 </html>
